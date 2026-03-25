@@ -1,0 +1,13 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<fingerprint>
+  <timestamp>2026-03-25 08:19:57.596 UTC</timestamp>
+  <md5sum>a557efcb909576286ed3fda6efdf6715</md5sum>
+  <fileName>Credential id=tokengithub name=tokenของ github</fileName>
+  <usages>
+    <entry>
+      <string>flask-docker</string>
+      <ranges>1-6</ranges>
+    </entry>
+  </usages>
+  <facets/>
+</fingerprint>
